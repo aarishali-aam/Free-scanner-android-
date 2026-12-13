@@ -75,6 +75,5 @@ Needs Android 10 or newer (64-bit phone).
 Folio Scan is an independent app and is not connected to CamScanner.
 
 Made by Aarish Ali from Sri Lanka.
-
-![App Screenshot 2](IMG_20261213_152846.jpg)
 ![App Screenshot 3](IMG_20261213_152911.jpg)
+![App Screenshot 2](IMG_20261213_152846.jpg)
