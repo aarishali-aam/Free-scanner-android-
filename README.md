@@ -1,3 +1,4 @@
+![App Screenshot 1](IMG-20261213-WA0054.jpg)
 The free CamScanner alternative. Every CamScanner tool you use daily, with no sign-up, no ads, no watermark and no premium lock.
 
 Scan documents, ID cards, books, receipts and whiteboards. Turn them into clean PDFs, Word, Excel or PowerPoint files, read the text, sign, stamp, merge and share. Scanning and text reading happen on your phone, and there are no ads or trackers.
@@ -74,3 +75,6 @@ Needs Android 10 or newer (64-bit phone).
 Folio Scan is an independent app and is not connected to CamScanner.
 
 Made by Aarish Ali from Sri Lanka.
+
+![App Screenshot 2](IMG_20261213_152846.jpg)
+![App Screenshot 3](IMG_20261213_152911.jpg)
